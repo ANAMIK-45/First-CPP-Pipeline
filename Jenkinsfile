@@ -1,41 +1,31 @@
+
 pipeline {
     agent any
 
     stages {
-        stage('Hello') {
+        stage('Checkout') {
             steps {
-                echo 'Hello! Jenkins is working.'
+                echo 'Source code fetched from GitHub'
             }
         }
 
-        stage('Check Git') {
+        stage('Check Tools') {
             steps {
                 bat 'git --version'
+                bat 'g++ --version'
             }
         }
 
-        stage('Check GCC') {
+        stage('Compile C++') {
             steps {
-                bat 'gcc --version'
+                bat 'g++ main.cpp -o main.exe'
             }
         }
 
-        stage('Check Java') {
+        stage('Run C++') {
             steps {
-                bat 'java -version'
+                bat 'main.exe'
             }
         }
-		
-		stage('complile main.cpp') {
-		    steps {
-			    bat 'gcc main.cpp -o main.exe'
-			}
-		}
-
-        stage('run main.exe') {
-		    steps{
-			    bat 'main.exe'
-			}
-        }		
     }
 }
