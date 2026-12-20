@@ -5,16 +5,16 @@ class A{
 private:
     int i;
 public:
-    A(int x = 0) : i(x)  //Using initializer list
+    A(int x = 0) : i(x) { //Using initializer list
         //i = x;
         cout << "Default/Parameterized constructor: member i : " << i << endl;
-    
+    }
 
     A(const A &obj) {   // Copy constructor with const reference
         i = obj.i;
         cout << "Copy constructor: member i : " << i << endl;
     }
-}
+};
 
 int main(){
 
