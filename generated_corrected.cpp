@@ -10,7 +10,7 @@ public:
         cout << "Default/Parameterized constructor: member i : " << i << endl;
     }
 
-    A(const A &obj){   // copy constructor with const reference
+    A(const A &obj){   // safer as const reference
         i = obj.i;
         cout << "Copy constructor: member i : " << i << endl;
     }
@@ -24,5 +24,6 @@ int main(){
 
     cout << "Hello from DEV branch!" << endl;
     cout << "If I push jenkin starts building\n";
+
     return 0;
 }
