@@ -1,49 +1,42 @@
 diff --git a/main.cpp b/main.cpp
 --- a/main.cpp
 +++ b/main.cpp
-@@ -1,32 +1,29 @@
--#include<iostream>
-+#include <iostream>
+@@ -2,31 +2,26 @@
  using namespace std;
  
--class A{
+ class A{
 -    private:
 -        int i;
 -    public:
 -        A(int x = 0): i(x){ //Using initializer list
-+class A {
+-        //i = x;
 +private:
 +    int i;
 +public:
-+    A(int x = 0) : i(x) { //Using initializer list
-         //i = x;
--        cout<<"Default/Parameterized constructor: member i : "<<i<<endl;
++    A(int x = 0) : i(x){
+         cout<<"Default/Parameterized constructor: member i : "<<i<<endl;
 -        }
-+        cout << "Default/Parameterized constructor: member i : " << i << endl;
 +    }
  
 -        A(A &obj){   // A(const A &obj)  // THIS IS MUCH SAFER AS OBJ REFERENCE IS CONSTANT, SO CANNOT BE CHANGED FROM COPY constructor.
-+    A(const A &obj) {   // copy constructor with const reference
++    A(const A &obj){
          i = obj.i;
--        cout<<"Copy constructor: member i : "<<i<<endl;
+         cout<<"Copy constructor: member i : "<<i<<endl;
 -        }
 -  
 -        
 -
-+        cout << "Copy constructor: member i : " << i << endl;
 +    }
  };
  
-+int main() {
-+    A a;          // Default constructor
-+    A b(99);      // Parameterized constructor
-+    A c = b;      // Copy constructor
-+    A d(b);       // Copy constructor
++int main(){
++    A a;               // Default constructor
++    A b(99);           // Parameterized constructor
++    A c = b;           // Copy constructor
++    A d(b);            // Copy constructor
  
 -int main(){
-+    cout << "Hello from DEV branch!" << endl;
-+    cout << "If I push jenkin starts building\n";
- 
+-
 -A a; // Default constructor
 -A b(99); // Parameterized constructor
 -A c = b; // Copy constructor
@@ -52,5 +45,7 @@ diff --git a/main.cpp b/main.cpp
 -cout << "Hello from DEV branch!" << endl;
 -cout<<"If I push jenkin starts building\n"
 -}
++    cout << "Hello from DEV branch!" << endl;
++    cout<<"If I push jenkin starts building\n";
 +    return 0;
 +}
