@@ -22,12 +22,8 @@ int main(){
     A b(99); // Parameterized constructor
     A c = b; // Copy constructor
     A d(b);  // Copy constructor
-hjkl;'
 
-
-
-eback
-    cout << "Hello from DEV branch!" << endl
-    cout << "If I push jenkin starts building\n"
+    cout << "Hello from DEV branch!" << endl;
+    cout << "If I push jenkin starts building\n";
     return 0;
 }
