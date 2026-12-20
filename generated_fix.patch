@@ -1,7 +1,18 @@
 diff --git a/main.cpp b/main.cpp
 --- a/main.cpp
 +++ b/main.cpp
-@@ -14,19 +14,17 @@
+@@ -5,28 +5,23 @@
+     private:
+         int i;
+     public:
+-        A(int x = 0): i(x){ //Using initializer list
+-        //i = x;
++        A(int x = 0): i(x){
+         cout<<"Default/Parameterized constructor: member i : "<<i<<endl;
+         }
+ 
+-        A(A &obj){   // A(const A &obj)  // THIS IS MUCH SAFER AS OBJ REFERENCE IS CONSTANT, SO CANNOT BE CHANGED FROM COPY constructor.
++        A(A &obj){
          i = obj.i;
          cout<<"Copy constructor: member i : "<<i<<endl;
          }
@@ -10,18 +21,19 @@ diff --git a/main.cpp b/main.cpp
 -
  };
  
- 
- int main(){
- 
--A a; // Default constructor
--A b(99); // Parameterized constructor
--A c = b; // Copy constructor
--A d(b);  // Copy constructor
++int main(){
 +    A a; // Default constructor
 +    A b(99); // Parameterized constructor
 +    A c = b; // Copy constructor
 +    A d(b);  // Copy constructor
  
+-int main(){
+-
+-A a; // Default constructor
+-A b(99); // Parameterized constructor
+-A c = b; // Copy constructor
+-A d(b);  // Copy constructor
+-
 -cout << "Hello from DEV branch!" << endl;
 -cout<<"If I push jenkin starts building\n"
 -}

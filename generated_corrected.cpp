@@ -5,20 +5,17 @@ class A{
     private:
         int i;
     public:
-        A(int x = 0): i(x){ //Using initializer list
-        //i = x;
+        A(int x = 0): i(x){
         cout<<"Default/Parameterized constructor: member i : "<<i<<endl;
         }
 
-        A(A &obj){   // A(const A &obj)  // THIS IS MUCH SAFER AS OBJ REFERENCE IS CONSTANT, SO CANNOT BE CHANGED FROM COPY constructor.
+        A(A &obj){
         i = obj.i;
         cout<<"Copy constructor: member i : "<<i<<endl;
         }
 };
 
-
 int main(){
-
     A a; // Default constructor
     A b(99); // Parameterized constructor
     A c = b; // Copy constructor
