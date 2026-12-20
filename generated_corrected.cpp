@@ -1,22 +1,24 @@
-#include <iostream>
+#include<iostream>
 using namespace std;
 
 class A{
-private:
-    int i;
-public:
-    A(int x = 0): i(x){ //Using initializer list
+    private:
+        int i;
+    public:
+        A(int x = 0): i(x){ //Using initializer list
         //i = x;
         cout<<"Default/Parameterized constructor: member i : "<<i<<endl;
-    }
+        }
 
-    A(const A &obj){   // Copy constructor with const reference
+        A(A &obj){   // A(const A &obj)  // THIS IS MUCH SAFER AS OBJ REFERENCE IS CONSTANT, SO CANNOT BE CHANGED FROM COPY constructor.
         i = obj.i;
         cout<<"Copy constructor: member i : "<<i<<endl;
-    }
+        }
 };
 
+
 int main(){
+
     A a; // Default constructor
     A b(99); // Parameterized constructor
     A c = b; // Copy constructor
