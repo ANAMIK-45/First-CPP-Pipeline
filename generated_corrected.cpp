@@ -5,14 +5,14 @@ class A{
 private:
     int i;
 public:
-    A(int x = 0) : i(x){ //Using initializer list
+    A(int x = 0): i(x){ //Using initializer list
         //i = x;
-        cout << "Default/Parameterized constructor: member i : " << i << endl;
+        cout<<"Default/Parameterized constructor: member i : "<<i<<endl;
     }
 
-    A(const A &obj){   // safer as const reference
+    A(const A &obj){   // Copy constructor with const reference
         i = obj.i;
-        cout << "Copy constructor: member i : " << i << endl;
+        cout<<"Copy constructor: member i : "<<i<<endl;
     }
 };
 
@@ -23,7 +23,6 @@ int main(){
     A d(b);  // Copy constructor
 
     cout << "Hello from DEV branch!" << endl;
-    cout << "If I push jenkin starts building\n";
-
+    cout<<"If I push jenkin starts building\n";
     return 0;
 }

@@ -1,7 +1,7 @@
 diff --git a/main.cpp b/main.cpp
 --- a/main.cpp
 +++ b/main.cpp
-@@ -1,32 +1,29 @@
+@@ -1,32 +1,28 @@
 -#include<iostream>
 +#include <iostream>
  using namespace std;
@@ -14,22 +14,20 @@ diff --git a/main.cpp b/main.cpp
 +private:
 +    int i;
 +public:
-+    A(int x = 0) : i(x){ //Using initializer list
++    A(int x = 0): i(x){ //Using initializer list
          //i = x;
--        cout<<"Default/Parameterized constructor: member i : "<<i<<endl;
+         cout<<"Default/Parameterized constructor: member i : "<<i<<endl;
 -        }
-+        cout << "Default/Parameterized constructor: member i : " << i << endl;
 +    }
  
 -        A(A &obj){   // A(const A &obj)  // THIS IS MUCH SAFER AS OBJ REFERENCE IS CONSTANT, SO CANNOT BE CHANGED FROM COPY constructor.
-+    A(const A &obj){   // safer as const reference
++    A(const A &obj){   // Copy constructor with const reference
          i = obj.i;
--        cout<<"Copy constructor: member i : "<<i<<endl;
+         cout<<"Copy constructor: member i : "<<i<<endl;
 -        }
 -  
 -        
 -
-+        cout << "Copy constructor: member i : " << i << endl;
 +    }
  };
  
@@ -40,9 +38,7 @@ diff --git a/main.cpp b/main.cpp
 +    A d(b);  // Copy constructor
  
 -int main(){
-+    cout << "Hello from DEV branch!" << endl;
-+    cout << "If I push jenkin starts building\n";
- 
+-
 -A a; // Default constructor
 -A b(99); // Parameterized constructor
 -A c = b; // Copy constructor
@@ -51,5 +47,7 @@ diff --git a/main.cpp b/main.cpp
 -cout << "Hello from DEV branch!" << endl;
 -cout<<"If I push jenkin starts building\n"
 -}
++    cout << "Hello from DEV branch!" << endl;
++    cout<<"If I push jenkin starts building\n";
 +    return 0;
 +}
