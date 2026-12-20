@@ -1,0 +1,31 @@
+diff --git a/main.cpp b/main.cpp
+--- a/main.cpp
++++ b/main.cpp
+@@ -14,19 +14,17 @@
+         i = obj.i;
+         cout<<"Copy constructor: member i : "<<i<<endl;
+         }
+-  
+-        
+-
+ };
+ 
+ 
+ int main(){
+ 
+-A a; // Default constructor
+-A b(99); // Parameterized constructor
+-A c = b; // Copy constructor
+-A d(b);  // Copy constructor
++    A a; // Default constructor
++    A b(99); // Parameterized constructor
++    A c = b; // Copy constructor
++    A d(b);  // Copy constructor
+ 
+-cout << "Hello from DEV branch!" << endl;
+-cout<<"If I push jenkin starts building\n"
+-}
++    cout << "Hello from DEV branch!" << endl;
++    cout<<"If I push jenkin starts building\n";
++    return 0;
++}
